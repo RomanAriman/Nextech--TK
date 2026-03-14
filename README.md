@@ -1,8 +1,4 @@
-# Playwright Home Assignment - SauceDemo
-
-## Git Repo Link
-Add your Git repository URL here after pushing:
-- `<YOUR_GIT_REPO_LINK>`
+# Playwright Home Assignment
 
 ## Objective Coverage
 This solution includes:
@@ -13,7 +9,7 @@ This solution includes:
 - Authentication, purchase flow, and data validation scenarios for https://www.saucedemo.com/
 
 ## Project Structure
-```text
+```
 .
 |-- pages/
 |   |-- BasePage.ts
@@ -110,4 +106,4 @@ Implemented in `tests/data-validation.spec.ts`:
 - Kept tests isolated and deterministic by using known test data.
 
 ## If This Suite Grows To 1,000 Tests
-The first change would be introducing role-based authenticated storage states through Playwright fixtures (instead of UI login in most tests). This gives the largest immediate payoff by reducing runtime and lowering flakiness from repeated login flows, while keeping test intent focused on the feature under test.
+The first change would be introducing role-based authenticated storage states through Playwright fixtures (instead of UI login in most tests). This gives the largest immediate payoff by reducing runtime and lowering flakiness from repeated login flows, while keeping test intent focused on the feature under test
